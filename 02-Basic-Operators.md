@@ -25,7 +25,7 @@
 // Error because < can't compare Boolean values
  ```
  * Nil-Coalescing operator `a ?? b `
-   * unwraps an optional `a` if it contains a value and returns `b` if `a` is nil
+   * unwraps an optional `a` if it contains a value and returns `b` if `a` is `nil`
    * in other words, `a != nil ? a : b`
   ```swift
    let defaultColorName = "red"
