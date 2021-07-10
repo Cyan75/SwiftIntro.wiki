@@ -3,3 +3,5 @@ Welcome to the SwiftIntro wiki!
 * [01 The Basic](https://github.com/Cyan75/SwiftIntro/wiki/01-The-Basic "The Basic")   
 * [02 Basic Operators](https://github.com/Cyan75/SwiftIntro/wiki/02-Basic-Operators "Basic Operators")
 * [03 Strings](https://github.com/Cyan75/SwiftIntro/wiki/03-Strings "Strings")
+* [04 Collection Types](https://github.com/Cyan75/SwiftIntro/wiki/04-Collection-Types "Collection Types")
+* [05 Control Flow](https://github.com/Cyan75/SwiftIntro/wiki/05-Control-Flow "Control Flow")
