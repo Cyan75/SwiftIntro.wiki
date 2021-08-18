@@ -7,3 +7,4 @@ Welcome to the SwiftIntro wiki!
 * [05 Control Flow](https://github.com/Cyan75/SwiftIntro/wiki/05-Control-Flow "Control Flow")
 * [06 Functions](https://github.com/Cyan75/SwiftIntro/wiki/06-Functions "Functions")
 * [07 Closures](https://github.com/Cyan75/SwiftIntro/wiki/07-Closures "Closures")
+* [08 Enumerations](https://github.com/Cyan75/SwiftIntro/wiki/08-Enumerations "Enumerations")
