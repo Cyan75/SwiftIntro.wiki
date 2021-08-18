@@ -5,3 +5,5 @@ Welcome to the SwiftIntro wiki!
 * [03 Strings](https://github.com/Cyan75/SwiftIntro/wiki/03-Strings "Strings")
 * [04 Collection Types](https://github.com/Cyan75/SwiftIntro/wiki/04-Collection-Types "Collection Types")
 * [05 Control Flow](https://github.com/Cyan75/SwiftIntro/wiki/05-Control-Flow "Control Flow")
+* [06 Functions](https://github.com/Cyan75/SwiftIntro/wiki/06-Functions "Functions")
+* [07 Closures](https://github.com/Cyan75/SwiftIntro/wiki/07-Closures "Closures")
