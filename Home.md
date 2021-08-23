@@ -8,3 +8,4 @@ Welcome to the SwiftIntro wiki!
 * [06 Functions](https://github.com/Cyan75/SwiftIntro/wiki/06-Functions "Functions")
 * [07 Closures](https://github.com/Cyan75/SwiftIntro/wiki/07-Closures "Closures")
 * [08 Enumerations](https://github.com/Cyan75/SwiftIntro/wiki/08-Enumerations "Enumerations")
+* [09 Structures and Classes](https://github.com/Cyan75/SwiftIntro/wiki/09-Structures-Classes "Structures and Classes")
