@@ -9,3 +9,5 @@ Welcome to the SwiftIntro wiki!
 * [07 Closures](https://github.com/Cyan75/SwiftIntro/wiki/07-Closures "Closures")
 * [08 Enumerations](https://github.com/Cyan75/SwiftIntro/wiki/08-Enumerations "Enumerations")
 * [09 Structures and Classes](https://github.com/Cyan75/SwiftIntro/wiki/09-Structures-Classes "Structures and Classes")
+* [10 Properties]
+(https://github.com/Cyan75/SwiftIntro/wiki/10-Properties "Properties")
