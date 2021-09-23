@@ -12,3 +12,4 @@ Welcome to the SwiftIntro wiki!
 * [10 Properties](https://github.com/Cyan75/SwiftIntro/wiki/10-Properties "Properties")
 * [11 Methods](https://github.com/Cyan75/SwiftIntro/wiki/11-Methods "Methods")
 * [12 Subscripts](https://github.com/Cyan75/SwiftIntro/wiki/12-Subscripts "Subscripts")
+* [13 Inheritance](https://github.com/Cyan75/SwiftIntro/wiki/13-Inheritance "Inheritance")
