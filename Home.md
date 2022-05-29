@@ -18,5 +18,5 @@ Welcome to the SwiftIntro wiki!
 * [16 Optional Chaining](https://github.com/Cyan75/SwiftIntro/wiki/16-Optional_Chaining "Optional Chaining")
 * [17 ](https://github.com/Cyan75/SwiftIntro/wiki/17- "")
 * [18 ](https://github.com/Cyan75/SwiftIntro/wiki/18- "")
-* [19 ](https://github.com/Cyan75/SwiftIntro/wiki/19- "")
-* [SwiftUI Localisation] (https://github.com/Cyan75/SwiftIntro/wiki/Localisation "Localisation")
+* [19 ](https://github.com/Cyan75/SwiftIntro/wiki/19- "") 
+* [SwiftUI Localisation](https://github.com/Cyan75/SwiftIntro/wiki/Localisation "Localisation")
