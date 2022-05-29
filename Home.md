@@ -19,3 +19,5 @@ Welcome to the SwiftIntro wiki!
 * [17 ](https://github.com/Cyan75/SwiftIntro/wiki/17- "")
 * [18 ](https://github.com/Cyan75/SwiftIntro/wiki/18- "")
 * [19 ](https://github.com/Cyan75/SwiftIntro/wiki/19- "")
+
+* [SwiftUI Localisation] (https://github.com/Cyan75/SwiftIntro/wiki/Localisation "Localisation")
